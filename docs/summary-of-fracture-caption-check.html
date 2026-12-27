@@ -119,7 +119,7 @@
 <main>
 <h1>Soi bài báo chú thích vết vỡ 3D</h1>
 <p class="lede">Một bài báo dạy máy viết một câu tả chỗ vỡ của đồ vật 3D, kiểu “vành trên của cái bình bị vỡ”. Trang này đọc toàn văn bài báo, rồi dùng chính dữ liệu tác giả công bố để xem kết quả trong bài chắc tới đâu.</p>
-<p class="cap">Bài: “3D fracture captioning from curvature disks with vision-language models”, Pattern Recognition Letters 212 (2027) 105–111. Đã đọc toàn văn; dữ liệu và code lấy từ repo công khai của tác giả. Thực hiện ngày 26–28/12/2026.</p>
+<p class="cap">Bài: “3D fracture captioning from curvature disks with vision-language models”, Pattern Recognition Letters 212 (2027) 105–111. Đã đọc toàn văn; dữ liệu và code lấy từ repo công khai của tác giả. Thực hiện ngày 26–28/12/2026. Code và kết quả để chạy lại: <a href="https://github.com/loveless2001/fracture-caption-paper-check">github.com/loveless2001/fracture-caption-paper-check</a>.</p>
 
 <div class="card chart">
   <h3>So trực tiếp trên bộ thử: câu tả có nói đúng chỗ vỡ cao hay thấp không</h3>
@@ -552,7 +552,7 @@ for held in range(max(folds, 1)):                                   # without fo
     fit = np.flatnonzero(~is_test &amp; (group != held))
     rows = np.flatnonzero(is_test &amp; (group == held)) if folds else test</pre></div>
 
-<p class="cap">Dữ liệu: bộ Breaking Bad (everyday) và repo NoodleGodz/Curvebased_Captioning, commit f9ca4d1. Số của trang này đọc từ thư mục <code>results/</code> và hai bảng công khai của tác giả; số ghi là của bài báo được chép từ Bảng 2, Bảng 5 và các mục 4.1, 4.3, 5.6 của bài.</p>
+<p class="cap">Dữ liệu: bộ Breaking Bad (everyday) và repo NoodleGodz/Curvebased_Captioning, commit f9ca4d1. Số của trang này đọc từ thư mục <code>results/</code> của <a href="https://github.com/loveless2001/fracture-caption-paper-check">repo kèm theo</a> và hai bảng công khai của tác giả; số ghi là của bài báo được chép từ Bảng 2, Bảng 5 và các mục 4.1, 4.3, 5.6 của bài.</p>
 </main>
 </body>
 </html>
