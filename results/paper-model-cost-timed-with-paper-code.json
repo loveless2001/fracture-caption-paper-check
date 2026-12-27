@@ -1,0 +1,57 @@
+{
+ "training": {
+  "gpu": "NVIDIA L40S",
+  "four_bit_base": true,
+  "timed_steps_per_stage": 24,
+  "phases": {
+   "stage_1_encoder_only": {
+    "seconds_per_step_of_two_pieces": 5.144,
+    "peak_gpu_gigabytes": 29.3,
+    "last_loss": 1.662
+   },
+   "stage_2_encoder_and_lora": {
+    "seconds_per_step_of_two_pieces": 5.21,
+    "peak_gpu_gigabytes": 30.2,
+    "last_loss": 1.017
+   }
+  },
+  "tokens_per_sequence_mean": 1062,
+  "geometry_tokens": 512,
+  "weights": {
+   "language_model": 4692257792,
+   "lora": 95178752,
+   "curvature_token_encoder": 4410630
+  },
+  "config": {
+   "epochs": 5,
+   "batch": 2,
+   "grad_accum": 8,
+   "freeze_lm_steps": 2000,
+   "val_split": 0.05
+  }
+ },
+ "training_estimate": {
+  "training_rows": 19097,
+  "steps_of_two_pieces": 47740,
+  "of_which_stage_1": 16000,
+  "gpu_hours": 68.8
+ },
+ "generation": {
+  "gpu": "NVIDIA L40S",
+  "four_bit_base": false,
+  "pieces_timed": 12,
+  "captions_per_piece": 2,
+  "answer_tokens": 71,
+  "prompt_tokens": 985,
+  "generated_shape": [
+   2,
+   71
+  ],
+  "seconds_per_piece": {
+   "curvature_token_encoder": 0.407,
+   "language_model": 2.677,
+   "total": 3.084
+  },
+  "peak_gpu_gigabytes": 17.9
+ }
+}

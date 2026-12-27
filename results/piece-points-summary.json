@@ -1,0 +1,17 @@
+{
+ "unbroken_objects": 288,
+ "pieces": 12415,
+ "closed_surfaces": 11929,
+ "missing": 151,
+ "missing_by_object_and_reason": {
+  "Bowl/d81f943065391492a7e760c0b399301 | object not in the dataset": 48,
+  "Vase/12d643221a3edaa4ab361b6be63163da | object not in the dataset": 42,
+  "Vase/b405b1caf6808336bced73c51e99f8b2 | object not in the dataset": 61
+ },
+ "points_shape": [
+  12415,
+  1024,
+  6
+ ],
+ "largest_coordinate": 0.99951171875
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Files of the paper's repository: it has no licence, and the table of human scores holds a device
+# id per rater. Fetch them with download-paper-repo-files-at-pinned-commit.py instead.
+data/captions.csv
+data/reviewer-scores.csv
+data/paper-repo-files-at-commit-f9ca4d1/
+
+# local secrets, never commit
+.env
+.env.*
+.modal.toml

@@ -1,0 +1,864 @@
+{
+ "pieces": 427,
+ "truly_upper": 258,
+ "pieces_per_class": {
+  "Vase": 136,
+  "ToyFigure": 89,
+  "Bowl": 63,
+  "Teapot": 29,
+  "Cup": 27,
+  "DrinkingUtensil": 23,
+  "Plate": 18,
+  "PillBottle": 14,
+  "Teacup": 13,
+  "WineBottle": 8,
+  "DrinkBottle": 7
+ },
+ "paper_condition": "as_stored, small",
+ "conditions": {
+  "as_stored, small": {
+   "pieces": 427,
+   "said_upper": 3,
+   "said_lower": 424,
+   "other_answers": 0,
+   "accuracy": 0.403,
+   "accuracy_of_always_the_commoner_truth": 0.604,
+   "correct_when_truly_upper": 0.012,
+   "correct_when_truly_lower": 1.0,
+   "separation": 0.814,
+   "separation_95": [
+    0.575,
+    1.0
+   ],
+   "separation_beyond_class": 0.799,
+   "separation_beyond_class_95": [
+    0.514,
+    0.982
+   ],
+   "lean_to_upper": {
+    "median": -1.375,
+    "ranks_upper_first": 0.568,
+    "ranks_upper_first_95": [
+     0.5,
+     0.637
+    ],
+    "ranks_upper_first_inside_class": 0.626,
+    "rank_correlation_with_other_axes": {
+     "x": -0.114,
+     "y": 0.377
+    },
+    "rank_correlation_with_height": 0.146,
+    "rank_correlation_with_height_95": [
+     0.032,
+     0.253
+    ],
+    "rank_correlation_beyond_class": 0.122,
+    "rank_correlation_beyond_class_95": [
+     0.005,
+     0.233
+    ],
+    "rank_correlation_inside_class": {
+     "Bowl": 0.033,
+     "ToyFigure": 0.014,
+     "Vase": 0.326
+    }
+   },
+   "visual_tokens_per_piece": 1200,
+   "cells_at_least_half_orange_per_piece_median": 0.0,
+   "cells_with_any_orange_per_piece_median": 45.0,
+   "pieces_with_no_cell_half_orange": 257,
+   "only_pieces_with_orange_in_the_picture": {
+    "pieces": 427,
+    "said_upper": 3,
+    "said_lower": 424,
+    "other_answers": 0,
+    "accuracy": 0.403,
+    "accuracy_of_always_the_commoner_truth": 0.604,
+    "correct_when_truly_upper": 0.012,
+    "correct_when_truly_lower": 1.0,
+    "separation": 0.814,
+    "separation_95": [
+     0.573,
+     1.0
+    ],
+    "separation_beyond_class": 0.799,
+    "separation_beyond_class_95": [
+     0.519,
+     0.983
+    ]
+   },
+   "said_upper_by_true_height_band": {
+    "0.0-0.2": [
+     0,
+     61
+    ],
+    "0.2-0.4": [
+     0,
+     54
+    ],
+    "0.4-0.6": [
+     0,
+     94
+    ],
+    "0.6-0.8": [
+     1,
+     116
+    ],
+    "0.8-1.0": [
+     2,
+     102
+    ]
+   },
+   "by_class": {
+    "Bowl": {
+     "pieces": 63,
+     "said_upper": 0,
+     "said_lower": 63,
+     "other_answers": 0,
+     "accuracy": 0.365,
+     "accuracy_of_always_the_commoner_truth": 0.635
+    },
+    "ToyFigure": {
+     "pieces": 89,
+     "said_upper": 0,
+     "said_lower": 89,
+     "other_answers": 0,
+     "accuracy": 0.573,
+     "accuracy_of_always_the_commoner_truth": 0.573
+    },
+    "Vase": {
+     "pieces": 136,
+     "said_upper": 1,
+     "said_lower": 135,
+     "other_answers": 0,
+     "accuracy": 0.382,
+     "accuracy_of_always_the_commoner_truth": 0.625,
+     "correct_when_truly_upper": 0.012,
+     "correct_when_truly_lower": 1.0,
+     "separation": 1.0,
+     "separation_95": [
+      1.0,
+      1.0
+     ],
+     "separation_beyond_class": 1.0,
+     "separation_beyond_class_95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "raw_answers": {
+    "LOWER": 424,
+    "UPPER": 3
+   }
+  },
+  "as_stored, large": {
+   "pieces": 427,
+   "said_upper": 8,
+   "said_lower": 419,
+   "other_answers": 0,
+   "accuracy": 0.415,
+   "accuracy_of_always_the_commoner_truth": 0.604,
+   "correct_when_truly_upper": 0.031,
+   "correct_when_truly_lower": 1.0,
+   "separation": 0.806,
+   "separation_95": [
+    0.506,
+    0.943
+   ],
+   "separation_beyond_class": 0.766,
+   "separation_beyond_class_95": [
+    0.475,
+    0.9
+   ],
+   "lean_to_upper": {
+    "median": -1.375,
+    "ranks_upper_first": 0.563,
+    "ranks_upper_first_95": [
+     0.498,
+     0.627
+    ],
+    "ranks_upper_first_inside_class": 0.602,
+    "rank_correlation_with_other_axes": {
+     "x": -0.116,
+     "y": 0.505
+    },
+    "rank_correlation_with_height": 0.137,
+    "rank_correlation_with_height_95": [
+     0.025,
+     0.237
+    ],
+    "rank_correlation_beyond_class": 0.118,
+    "rank_correlation_beyond_class_95": [
+     0.006,
+     0.218
+    ],
+    "rank_correlation_inside_class": {
+     "Bowl": 0.1,
+     "ToyFigure": 0.172,
+     "Vase": 0.232
+    }
+   },
+   "visual_tokens_per_piece": 3996,
+   "cells_at_least_half_orange_per_piece_median": 11.0,
+   "cells_with_any_orange_per_piece_median": 93.0,
+   "pieces_with_no_cell_half_orange": 122,
+   "only_pieces_with_orange_in_the_picture": {
+    "pieces": 427,
+    "said_upper": 8,
+    "said_lower": 419,
+    "other_answers": 0,
+    "accuracy": 0.415,
+    "accuracy_of_always_the_commoner_truth": 0.604,
+    "correct_when_truly_upper": 0.031,
+    "correct_when_truly_lower": 1.0,
+    "separation": 0.806,
+    "separation_95": [
+     0.518,
+     0.939
+    ],
+    "separation_beyond_class": 0.766,
+    "separation_beyond_class_95": [
+     0.48,
+     0.905
+    ]
+   },
+   "said_upper_by_true_height_band": {
+    "0.0-0.2": [
+     0,
+     61
+    ],
+    "0.2-0.4": [
+     0,
+     54
+    ],
+    "0.4-0.6": [
+     1,
+     94
+    ],
+    "0.6-0.8": [
+     2,
+     116
+    ],
+    "0.8-1.0": [
+     5,
+     102
+    ]
+   },
+   "by_class": {
+    "Bowl": {
+     "pieces": 63,
+     "said_upper": 1,
+     "said_lower": 62,
+     "other_answers": 0,
+     "accuracy": 0.381,
+     "accuracy_of_always_the_commoner_truth": 0.635,
+     "correct_when_truly_upper": 0.025,
+     "correct_when_truly_lower": 1.0,
+     "separation": 0.371,
+     "separation_95": [
+      0.191,
+      0.552
+     ],
+     "separation_beyond_class": 0.371,
+     "separation_beyond_class_95": [
+      0.203,
+      0.552
+     ]
+    },
+    "ToyFigure": {
+     "pieces": 89,
+     "said_upper": 0,
+     "said_lower": 89,
+     "other_answers": 0,
+     "accuracy": 0.573,
+     "accuracy_of_always_the_commoner_truth": 0.573
+    },
+    "Vase": {
+     "pieces": 136,
+     "said_upper": 0,
+     "said_lower": 136,
+     "other_answers": 0,
+     "accuracy": 0.375,
+     "accuracy_of_always_the_commoner_truth": 0.625
+    }
+   },
+   "raw_answers": {
+    "LOWER": 419,
+    "UPPER": 8
+   }
+  },
+  "upright, small": {
+   "pieces": 427,
+   "said_upper": 66,
+   "said_lower": 361,
+   "other_answers": 0,
+   "accuracy": 0.536,
+   "accuracy_of_always_the_commoner_truth": 0.604,
+   "correct_when_truly_upper": 0.244,
+   "correct_when_truly_lower": 0.982,
+   "separation": 0.872,
+   "separation_95": [
+    0.823,
+    0.915
+   ],
+   "separation_beyond_class": 0.856,
+   "separation_beyond_class_95": [
+    0.806,
+    0.902
+   ],
+   "lean_to_upper": {
+    "median": -1.375,
+    "ranks_upper_first": 0.817,
+    "ranks_upper_first_95": [
+     0.763,
+     0.866
+    ],
+    "ranks_upper_first_inside_class": 0.871,
+    "rank_correlation_with_other_axes": {
+     "x": -0.114,
+     "y": -0.027
+    },
+    "rank_correlation_with_height": 0.689,
+    "rank_correlation_with_height_95": [
+     0.611,
+     0.752
+    ],
+    "rank_correlation_beyond_class": 0.682,
+    "rank_correlation_beyond_class_95": [
+     0.604,
+     0.746
+    ],
+    "rank_correlation_inside_class": {
+     "Bowl": 0.366,
+     "ToyFigure": 0.677,
+     "Vase": 0.755
+    }
+   },
+   "visual_tokens_per_piece": 1200,
+   "cells_at_least_half_orange_per_piece_median": 0.0,
+   "cells_with_any_orange_per_piece_median": 42.0,
+   "pieces_with_no_cell_half_orange": 251,
+   "only_pieces_with_orange_in_the_picture": {
+    "pieces": 425,
+    "said_upper": 64,
+    "said_lower": 361,
+    "other_answers": 0,
+    "accuracy": 0.534,
+    "accuracy_of_always_the_commoner_truth": 0.602,
+    "correct_when_truly_upper": 0.238,
+    "correct_when_truly_lower": 0.982,
+    "separation": 0.878,
+    "separation_95": [
+     0.828,
+     0.919
+    ],
+    "separation_beyond_class": 0.862,
+    "separation_beyond_class_95": [
+     0.812,
+     0.908
+    ]
+   },
+   "said_upper_by_true_height_band": {
+    "0.0-0.2": [
+     0,
+     61
+    ],
+    "0.2-0.4": [
+     1,
+     54
+    ],
+    "0.4-0.6": [
+     2,
+     94
+    ],
+    "0.6-0.8": [
+     17,
+     116
+    ],
+    "0.8-1.0": [
+     46,
+     102
+    ]
+   },
+   "by_class": {
+    "Bowl": {
+     "pieces": 63,
+     "said_upper": 0,
+     "said_lower": 63,
+     "other_answers": 0,
+     "accuracy": 0.365,
+     "accuracy_of_always_the_commoner_truth": 0.635
+    },
+    "ToyFigure": {
+     "pieces": 89,
+     "said_upper": 15,
+     "said_lower": 74,
+     "other_answers": 0,
+     "accuracy": 0.719,
+     "accuracy_of_always_the_commoner_truth": 0.573,
+     "correct_when_truly_upper": 0.368,
+     "correct_when_truly_lower": 0.98,
+     "separation": 0.895,
+     "separation_95": [
+      0.778,
+      0.97
+     ],
+     "separation_beyond_class": 0.895,
+     "separation_beyond_class_95": [
+      0.775,
+      0.967
+     ]
+    },
+    "Vase": {
+     "pieces": 136,
+     "said_upper": 31,
+     "said_lower": 105,
+     "other_answers": 0,
+     "accuracy": 0.603,
+     "accuracy_of_always_the_commoner_truth": 0.625,
+     "correct_when_truly_upper": 0.365,
+     "correct_when_truly_lower": 1.0,
+     "separation": 0.824,
+     "separation_95": [
+      0.739,
+      0.901
+     ],
+     "separation_beyond_class": 0.824,
+     "separation_beyond_class_95": [
+      0.74,
+      0.899
+     ]
+    }
+   },
+   "raw_answers": {
+    "LOWER": 361,
+    "UPPER": 66
+   }
+  },
+  "upright, large": {
+   "pieces": 427,
+   "said_upper": 71,
+   "said_lower": 356,
+   "other_answers": 0,
+   "accuracy": 0.553,
+   "accuracy_of_always_the_commoner_truth": 0.604,
+   "correct_when_truly_upper": 0.267,
+   "correct_when_truly_lower": 0.988,
+   "separation": 0.861,
+   "separation_95": [
+    0.81,
+    0.908
+   ],
+   "separation_beyond_class": 0.844,
+   "separation_beyond_class_95": [
+    0.791,
+    0.894
+   ],
+   "lean_to_upper": {
+    "median": -1.375,
+    "ranks_upper_first": 0.831,
+    "ranks_upper_first_95": [
+     0.776,
+     0.882
+    ],
+    "ranks_upper_first_inside_class": 0.88,
+    "rank_correlation_with_other_axes": {
+     "x": -0.1,
+     "y": -0.053
+    },
+    "rank_correlation_with_height": 0.727,
+    "rank_correlation_with_height_95": [
+     0.656,
+     0.783
+    ],
+    "rank_correlation_beyond_class": 0.719,
+    "rank_correlation_beyond_class_95": [
+     0.648,
+     0.777
+    ],
+    "rank_correlation_inside_class": {
+     "Bowl": 0.359,
+     "ToyFigure": 0.688,
+     "Vase": 0.811
+    }
+   },
+   "visual_tokens_per_piece": 3996,
+   "cells_at_least_half_orange_per_piece_median": 12.0,
+   "cells_with_any_orange_per_piece_median": 87.0,
+   "pieces_with_no_cell_half_orange": 115,
+   "only_pieces_with_orange_in_the_picture": {
+    "pieces": 425,
+    "said_upper": 71,
+    "said_lower": 354,
+    "other_answers": 0,
+    "accuracy": 0.555,
+    "accuracy_of_always_the_commoner_truth": 0.602,
+    "correct_when_truly_upper": 0.27,
+    "correct_when_truly_lower": 0.988,
+    "separation": 0.861,
+    "separation_95": [
+     0.809,
+     0.91
+    ],
+    "separation_beyond_class": 0.843,
+    "separation_beyond_class_95": [
+     0.793,
+     0.892
+    ]
+   },
+   "said_upper_by_true_height_band": {
+    "0.0-0.2": [
+     0,
+     61
+    ],
+    "0.2-0.4": [
+     1,
+     54
+    ],
+    "0.4-0.6": [
+     1,
+     94
+    ],
+    "0.6-0.8": [
+     23,
+     116
+    ],
+    "0.8-1.0": [
+     46,
+     102
+    ]
+   },
+   "by_class": {
+    "Bowl": {
+     "pieces": 63,
+     "said_upper": 0,
+     "said_lower": 63,
+     "other_answers": 0,
+     "accuracy": 0.365,
+     "accuracy_of_always_the_commoner_truth": 0.635
+    },
+    "ToyFigure": {
+     "pieces": 89,
+     "said_upper": 11,
+     "said_lower": 78,
+     "other_answers": 0,
+     "accuracy": 0.674,
+     "accuracy_of_always_the_commoner_truth": 0.573,
+     "correct_when_truly_upper": 0.263,
+     "correct_when_truly_lower": 0.98,
+     "separation": 0.822,
+     "separation_95": [
+      0.665,
+      0.923
+     ],
+     "separation_beyond_class": 0.822,
+     "separation_beyond_class_95": [
+      0.666,
+      0.929
+     ]
+    },
+    "Vase": {
+     "pieces": 136,
+     "said_upper": 42,
+     "said_lower": 94,
+     "other_answers": 0,
+     "accuracy": 0.669,
+     "accuracy_of_always_the_commoner_truth": 0.625,
+     "correct_when_truly_upper": 0.482,
+     "correct_when_truly_lower": 0.98,
+     "separation": 0.83,
+     "separation_95": [
+      0.74,
+      0.907
+     ],
+     "separation_beyond_class": 0.83,
+     "separation_beyond_class_95": [
+      0.743,
+      0.908
+     ]
+    }
+   },
+   "raw_answers": {
+    "LOWER": 356,
+    "UPPER": 71
+   }
+  },
+  "side_view, large": {
+   "pieces": 427,
+   "said_upper": 63,
+   "said_lower": 364,
+   "other_answers": 0,
+   "accuracy": 0.529,
+   "accuracy_of_always_the_commoner_truth": 0.604,
+   "correct_when_truly_upper": 0.233,
+   "correct_when_truly_lower": 0.982,
+   "separation": 0.812,
+   "separation_95": [
+    0.751,
+    0.862
+   ],
+   "separation_beyond_class": 0.801,
+   "separation_beyond_class_95": [
+    0.741,
+    0.853
+   ],
+   "lean_to_upper": {
+    "median": -1.125,
+    "ranks_upper_first": 0.896,
+    "ranks_upper_first_95": [
+     0.856,
+     0.932
+    ],
+    "ranks_upper_first_inside_class": 0.923,
+    "rank_correlation_with_other_axes": {
+     "x": -0.068,
+     "y": 0.066
+    },
+    "rank_correlation_with_height": 0.742,
+    "rank_correlation_with_height_95": [
+     0.682,
+     0.79
+    ],
+    "rank_correlation_beyond_class": 0.729,
+    "rank_correlation_beyond_class_95": [
+     0.667,
+     0.779
+    ],
+    "rank_correlation_inside_class": {
+     "Bowl": 0.769,
+     "ToyFigure": 0.792,
+     "Vase": 0.777
+    }
+   },
+   "visual_tokens_per_piece": 666,
+   "cells_at_least_half_orange_per_piece_median": 0.0,
+   "cells_with_any_orange_per_piece_median": 13.0,
+   "pieces_with_no_cell_half_orange": 230,
+   "only_pieces_with_orange_in_the_picture": {
+    "pieces": 405,
+    "said_upper": 63,
+    "said_lower": 342,
+    "other_answers": 0,
+    "accuracy": 0.546,
+    "accuracy_of_always_the_commoner_truth": 0.595,
+    "correct_when_truly_upper": 0.249,
+    "correct_when_truly_lower": 0.982,
+    "separation": 0.828,
+    "separation_95": [
+     0.769,
+     0.88
+    ],
+    "separation_beyond_class": 0.816,
+    "separation_beyond_class_95": [
+     0.759,
+     0.865
+    ]
+   },
+   "said_upper_by_true_height_band": {
+    "0.0-0.2": [
+     0,
+     61
+    ],
+    "0.2-0.4": [
+     1,
+     54
+    ],
+    "0.4-0.6": [
+     5,
+     94
+    ],
+    "0.6-0.8": [
+     21,
+     116
+    ],
+    "0.8-1.0": [
+     36,
+     102
+    ]
+   },
+   "by_class": {
+    "Bowl": {
+     "pieces": 63,
+     "said_upper": 1,
+     "said_lower": 62,
+     "other_answers": 0,
+     "accuracy": 0.381,
+     "accuracy_of_always_the_commoner_truth": 0.635,
+     "correct_when_truly_upper": 0.025,
+     "correct_when_truly_lower": 1.0,
+     "separation": 0.968,
+     "separation_95": [
+      0.879,
+      1.0
+     ],
+     "separation_beyond_class": 0.968,
+     "separation_beyond_class_95": [
+      0.891,
+      1.0
+     ]
+    },
+    "ToyFigure": {
+     "pieces": 89,
+     "said_upper": 14,
+     "said_lower": 75,
+     "other_answers": 0,
+     "accuracy": 0.73,
+     "accuracy_of_always_the_commoner_truth": 0.573,
+     "correct_when_truly_upper": 0.368,
+     "correct_when_truly_lower": 1.0,
+     "separation": 0.9,
+     "separation_95": [
+      0.814,
+      0.957
+     ],
+     "separation_beyond_class": 0.9,
+     "separation_beyond_class_95": [
+      0.818,
+      0.959
+     ]
+    },
+    "Vase": {
+     "pieces": 136,
+     "said_upper": 33,
+     "said_lower": 103,
+     "other_answers": 0,
+     "accuracy": 0.588,
+     "accuracy_of_always_the_commoner_truth": 0.625,
+     "correct_when_truly_upper": 0.365,
+     "correct_when_truly_lower": 0.961,
+     "separation": 0.817,
+     "separation_95": [
+      0.723,
+      0.898
+     ],
+     "separation_beyond_class": 0.817,
+     "separation_beyond_class_95": [
+      0.722,
+      0.897
+     ]
+    }
+   },
+   "raw_answers": {
+    "LOWER": 364,
+    "UPPER": 63
+   }
+  }
+ },
+ "small_network_predicted_height": {
+  "objects seen in training": {
+   "ranks_upper_first": 0.864,
+   "ranks_upper_first_95": [
+    0.814,
+    0.907
+   ],
+   "ranks_upper_first_inside_class": 0.879,
+   "rank_correlation_with_height": 0.659,
+   "rank_correlation_with_height_95": [
+    0.576,
+    0.725
+   ],
+   "rank_correlation_beyond_class": 0.628,
+   "rank_correlation_beyond_class_95": [
+    0.537,
+    0.7
+   ],
+   "rank_correlation_inside_class": {
+    "Bowl": 0.502,
+    "ToyFigure": 0.635,
+    "Vase": 0.591
+   }
+  },
+  "objects unseen in training": {
+   "ranks_upper_first": 0.728,
+   "ranks_upper_first_95": [
+    0.661,
+    0.789
+   ],
+   "ranks_upper_first_inside_class": 0.743,
+   "rank_correlation_with_height": 0.419,
+   "rank_correlation_with_height_95": [
+    0.301,
+    0.524
+   ],
+   "rank_correlation_beyond_class": 0.398,
+   "rank_correlation_beyond_class_95": [
+    0.278,
+    0.504
+   ],
+   "rank_correlation_inside_class": {
+    "Bowl": 0.237,
+    "ToyFigure": 0.44,
+    "Vase": 0.342
+   }
+  }
+ },
+ "class_mean_height_alone": {
+  "ranks_upper_first": 0.569,
+  "ranks_upper_first_95": [
+   0.499,
+   0.638
+  ],
+  "ranks_upper_first_inside_class": 0.5,
+  "rank_correlation_with_height": 0.096,
+  "rank_correlation_with_height_95": [
+   -0.031,
+   0.218
+  ],
+  "rank_correlation_beyond_class": -0.029,
+  "rank_correlation_beyond_class_95": [
+   -0.159,
+   0.101
+  ],
+  "rank_correlation_inside_class": {}
+ },
+ "test_pieces_whose_break_is_also_in_training": {
+  "of_these_pieces": 310,
+  "of_all_test_pieces": [
+   754,
+   1236
+  ]
+ },
+ "captions_scored_earlier_on_these_pieces": {
+  "reference_1": {
+   "claims": 247,
+   "separation_beyond_class": 0.502,
+   "separation_beyond_class_95": [
+    0.429,
+    0.577
+   ]
+  },
+  "reference_2": {
+   "claims": 248,
+   "separation_beyond_class": 0.535,
+   "separation_beyond_class_95": [
+    0.469,
+    0.602
+   ]
+  },
+  "paper_model": {
+   "claims": 299,
+   "separation_beyond_class": 0.545,
+   "separation_beyond_class_95": [
+    0.475,
+    0.615
+   ]
+  },
+  "network_taught_true_location": {
+   "claims": 427,
+   "separation_beyond_class": 0.841,
+   "separation_beyond_class_95": [
+    0.788,
+    0.89
+   ]
+  },
+  "network_taught_true_location_unseen_objects": {
+   "claims": 427,
+   "separation_beyond_class": 0.684,
+   "separation_beyond_class_95": [
+    0.62,
+    0.744
+   ]
+  }
+ }
+}
